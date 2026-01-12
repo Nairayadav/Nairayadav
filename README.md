@@ -1,5 +1,17 @@
 # 💫 About Me:
-Hi, I’m someone who enjoys learning new things and taking on challenges. I have experience with data entry, teamwork, and using tools like Excel. I’m always curious, reliable, and ready to contribute wherever I can.I am a student of B.Tech 3rd Year . 
+Hi, I’m Naira Yadav 👋 
+
+I like learning by building projects instead of just reading theory.  
+My main interest is in **core programming, logic building, and creating interactive applications**.
+
+I’ve worked with **Java, Python, and JavaScript**, and built projects like:
+- a **Java desktop game**
+- **AI-based applications**
+- creative frontend projects focused on logic + UI
+
+I prefer strengthening my **fundamentals and problem-solving skills** rather than chasing every new framework.
+
+🌱 Growing through consistency and real projects.
 
 
 ## 🌐 Socials:
