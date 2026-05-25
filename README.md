@@ -1,6 +1,6 @@
 # Hi, I'm Naira Yadav 👋
 
-🎓 Final Year B.Tech CSE (Cyber Security) Student at PSIT
+🎓 B.Tech CSE (Cyber Security) Student at PSIT
 🚀 Contributor at GSSoC 2026
 🔐 Passionate about AI, Cybersecurity, Open Source, and Python Development
 
